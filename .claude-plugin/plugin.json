@@ -1,0 +1,9 @@
+{
+  "name": "history",
+  "description": "Search the raw, word for word log of all your past Claude Code sessions. Adds the claude-history MCP server (sessions_search, sessions_read, sessions_list, sessions_query) and tells Claude to search it before guessing about past work.",
+  "version": "0.1.0",
+  "author": { "name": "Frederik Wouters", "email": "frederik.wouters@dropsolid.com" },
+  "homepage": "https://github.com/woutersf/claude-skill-history",
+  "repository": "https://github.com/woutersf/claude-skill-history",
+  "license": "MIT"
+}
