@@ -24,3 +24,5 @@ It does three things:
 ## License
 
 MIT
+
+Made by [Frederik Wouters](https://frederikwouters.be/).
