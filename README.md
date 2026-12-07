@@ -21,6 +21,10 @@ It does three things:
 4. Optional: put one line in `~/.claude/CLAUDE.md` for sessions where plugins are off:
    "Before guessing about past work, decisions or errors, search history with sessions_search."
 
+## More skills
+
+More Claude Code plugins and skills by the same author are in the [woutersf-marketplace](https://github.com/woutersf/woutersf-marketplace).
+
 ## License
 
 MIT
